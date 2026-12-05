@@ -1,18 +1,266 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Viktor Games</title>
-</head>
-<body>
-    <h1>Viktor Games</h1>
-    <p>Welcome to the app's official page.</p>
 
-    <h2>Documentation</h2>
-    <ul>
-        <li><a href="terms.html">Terms of Service</a></li>
-        <li><a href="privacy.html">Privacy Policy</a></li>
-    </ul>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101722">
+<meta name="description" content="Viktor Games - Independent game development. Discover The Fate of a Nation.">
+<title>Viktor Games | Official Website</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg: #101722;
+    --panel: #192535;
+    --gold: #c6a45c;
+    --text: #e8eaf0;
+    --muted: #9ba8b8;
+    --border: rgba(198,164,92,.22);
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(ellipse at 50% 0%, #293b50 0%, transparent 55%),
+        var(--bg);
+    color: var(--text);
+    font-family: Inter, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    padding: 24px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-family: Cinzel, serif;
+    color: var(--gold);
+    font-size: 21px;
+    letter-spacing: 3px;
+}
+
+nav { display: flex; gap: 24px; }
+
+nav a, footer a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    transition: .2s;
+}
+
+nav a:hover, footer a:hover { color: var(--gold); }
+
+.hero {
+    max-width: 1050px;
+    margin: 100px auto 90px;
+    padding: 0 24px;
+    text-align: center;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+h1 {
+    font-family: Cinzel, serif;
+    font-size: clamp(38px, 7vw, 72px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+h1 span { color: var(--gold); }
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.divider {
+    width: 90px;
+    height: 2px;
+    background: var(--gold);
+    margin: 35px auto;
+}
+
+.game {
+    max-width: 950px;
+    margin: auto;
+    padding: 0 24px 80px;
+}
+
+.game-card {
+    background: linear-gradient(135deg, #1c2b3d, #131e2b);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 45px;
+    text-align: center;
+    box-shadow: 0 20px 70px #0004;
+}
+
+.game-card h2 {
+    font-family: Cinzel, serif;
+    font-size: clamp(25px, 4vw, 38px);
+    color: var(--gold);
+    margin: 0 0 15px;
+}
+
+.game-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 25px;
+    border: 1px solid var(--border);
+    padding: 9px 16px;
+    border-radius: 30px;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.documents {
+    max-width: 950px;
+    margin: auto;
+    padding: 0 24px 90px;
+}
+
+.documents h2 {
+    font-family: Cinzel, serif;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.link-card {
+    display: block;
+    padding: 25px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    text-decoration: none;
+    color: var(--text);
+    transition: .2s;
+}
+
+.link-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold);
+}
+
+.link-card strong {
+    display: block;
+    color: var(--gold);
+    margin-bottom: 9px;
+}
+
+.link-card span {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 35px 20px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+@media(max-width:600px) {
+    header { padding: 20px; flex-direction: column; gap: 18px; }
+    nav { gap: 18px; }
+    .hero { margin: 75px auto; }
+    .game-card { padding: 30px 20px; }
+    .links { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">VIKTOR GAMES</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#games">Games</a>
+        <a href="#documents">Legal</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="eyebrow">INDEPENDENT GAME DEVELOPMENT</div>
+        <h1>History is yours<br>to <span>rewrite.</span></h1>
+        <div class="divider"></div>
+        <p>
+            Welcome to Viktor Games, an independent game development
+            studio focused on strategy, history, and immersive
+            experiences.
+        </p>
+    </section>
+
+    <section class="game" id="games">
+        <div class="game-card">
+            <div class="eyebrow">OUR FEATURED PROJECT</div>
+            <h2>The Fate of a Nation</h2>
+            <p>
+                Shape the destiny of nations, make strategic decisions,
+                and create your own path through history.
+                Every decision can change the course of your world.
+            </p>
+            <div class="tag">STRATEGY · HISTORY · NATIONS</div>
+        </div>
+    </section>
+
+    <section class="documents" id="documents">
+        <h2>Official Documents</h2>
+        <div class="links">
+            <a class="link-card" href="terms.html">
+                <strong>Terms of Service ↗</strong>
+                <span>Read the rules and conditions for using our game.</span>
+            </a>
+
+            <a class="link-card" href="privacy.html">
+                <strong>Privacy Policy ↗</strong>
+                <span>Learn how gameplay information and data are handled.</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="logo">VIKTOR GAMES</div>
+    © 2026 Viktor Games. All rights reserved.
+    <br>
+    <a href="terms.html">Terms of Service</a>
+    &nbsp;·&nbsp;
+    <a href="privacy.html">Privacy Policy</a>
+</footer>
+
 </body>
 </html>
